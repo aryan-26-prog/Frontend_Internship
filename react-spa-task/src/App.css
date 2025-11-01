@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right top, #1e3c72, #2a5298);
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.navbar {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #ffffff33;
+}
+
+.nav-link {
+  color: #fff;
+  margin: 0 25px;
+  font-size: 18px;
+  text-decoration: none;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffcc00;
+  transform: scale(1.1);
+}
+
+.container {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page {
+  max-width: 700px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(12px);
+  text-align: center;
+  animation: fadeSlide 1s ease-in-out;
+}
+
+@keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0,0,0,0.4);
+  font-size: 16px;
+  margin-top: 50px;
+  color: #eee;
+  backdrop-filter: blur(10px);
+}
+
+.btn-animated {
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin-top: 20px;
+  font-size: 16px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.btn-animated:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
